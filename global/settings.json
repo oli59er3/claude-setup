@@ -1,0 +1,13 @@
+{
+  "theme": "light",
+  "permissions": {
+    "allow": [
+      "Bash(ls *)", "Bash(cat *)", "Bash(head *)", "Bash(tail *)", "Bash(wc *)",
+      "Bash(find *)", "Bash(grep *)", "Bash(rg *)", "Bash(which *)",
+      "Bash(git status *)", "Bash(git diff *)", "Bash(git log *)", "Bash(git branch *)", "Bash(git show *)",
+      "Bash(gh pr view *)", "Bash(gh pr list *)", "Bash(gh repo view *)",
+      "Bash(npm run *)", "Bash(shopify theme dev *)", "Bash(shopify theme check *)",
+      "Bash(npx skills find *)"
+    ]
+  }
+}
